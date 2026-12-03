@@ -1,6 +1,6 @@
 (()=>{'use strict';const pages=window.REVISTA_PAGES||[];const intro=document.getElementById('intro'),reader=document.getElementById('reader'),closed=document.getElementById('closedBook');const left=document.getElementById('leftPage'),right=document.getElementById('rightPage'),sheet=document.getElementById('turnSheet'),front=document.getElementById('turnFront'),back=document.getElementById('turnBack');let index=1,opened=false,sound=true;const sfx = {
-  abrir: new Audio('./abrir.mp3'),
-  hoja: new Audio('./hoja.mp3')
+  abrir: new Audio('abrir.mp3'),
+  hoja: new Audio('hoja.mp3')
 };
 
 Object.values(sfx).forEach(audio => {
