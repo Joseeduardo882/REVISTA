@@ -3,7 +3,7 @@
 Proyecto estático HTML, CSS y JavaScript. La portada se presenta cerrada al inicio; al abrirla aparece el lector interactivo, con navegación, índice, teclado, gestos táctiles y páginas con desplazamiento vertical interno en escritorio y móvil, audio personalizado en la navegación y contraportada exterior al final (21 pantallas: 20 páginas de lectura aproximadas y una contraportada exterior).
 
 ## Sonido
-El botón **SONIDO: ON/OFF** aparece arriba desde la portada y también dentro del lector. Con el sonido activado, `abrir.mp3` suena al abrir el libro y el audio personalizado de `hoja.mp3` al tocar las flechas para pasar o regresar de hoja. El sonido queda activado de inicio (el navegador lo reproduce después de la primera interacción).
+El botón **SONIDO: ON/OFF** aparece arriba desde la portada y también dentro del lector. Con el sonido activado, `assets/abrir.mp3` suena al abrir el libro y el audio personalizado de `assets/hoja.mp3` al tocar las flechas para pasar o regresar de hoja. El sonido queda activado de inicio (el navegador lo reproduce después de la primera interacción).
 
 ## Ejecutar localmente
 1. Descomprime la carpeta del proyecto.
